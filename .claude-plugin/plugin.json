@@ -1,0 +1,29 @@
+{
+  "name": "leasebreak",
+  "version": "1.0.0",
+  "description": "Cost of breaking a lease: estimate break cost, compare options, notice letter, negotiation checklist.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://lease-break.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/leasebreak-plugin",
+  "license": "MIT",
+  "keywords": [
+    "break",
+    "checklist",
+    "compare",
+    "cost",
+    "estimate",
+    "letter",
+    "negotiation",
+    "notice",
+    "options",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "LeaseBreak",
+  "documentationUrl": "https://lease-break.magicteams.ai/",
+  "supportUrl": "https://lease-break.magicteams.ai/support",
+  "privacyPolicyUrl": "https://lease-break.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://lease-break.magicteams.ai/terms"
+}

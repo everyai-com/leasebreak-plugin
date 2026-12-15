@@ -1,0 +1,14 @@
+{
+  "name": "leasebreak",
+  "description": "LeaseBreak: Cost of breaking a lease.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "leasebreak",
+      "source": "./",
+      "description": "Cost of breaking a lease: estimate break cost, compare options, notice letter, negotiation checklist."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leasebreak": {
+      "type": "http",
+      "url": "https://lease-break.magicteams.ai/mcp"
+    }
+  }
+}
