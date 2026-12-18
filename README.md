@@ -4,14 +4,8 @@ Cost of breaking a lease. A Claude plugin by Magicteams AI that connects the Lea
 
 Tools: Estimate break cost, Compare options, Notice letter, Negotiation checklist.
 
-- Website: https://lease-break.magicteams.ai/
-- Privacy: https://lease-break.magicteams.ai/privacy
-- Terms: https://lease-break.magicteams.ai/terms
-- Support: https://lease-break.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/leasebreak-plugin
-/plugin install leasebreak@leasebreak
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

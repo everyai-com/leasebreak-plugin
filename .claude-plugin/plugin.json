@@ -1,6 +1,6 @@
 {
   "name": "leasebreak",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cost of breaking a lease: estimate break cost, compare options, notice letter, negotiation checklist.",
   "author": {
     "name": "Magicteams AI"
